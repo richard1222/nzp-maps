@@ -26,3 +26,8 @@ Map content belongs to its authors. This catalog is not affiliated with or endor
 ## Maintenance
 
 Keep `file` as the author-published ZIP URL and verify `size`, `sha256` and `bsp` after any upstream archive change. The PS3 parser accepts a `maps` array and optional name, author, version, size, description, date and thumbnail fields; descriptions may contain up to six lines. Catalog validation does not guarantee a custom map will run correctly.
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
