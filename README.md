@@ -31,3 +31,5 @@ Keep `file` as the author-published ZIP URL and verify `size`, `sha256` and `bsp
 
 - Discord server: https://discord.gg/kxjXMva2NG
 - Discord: unosdoppleganger
+
+Contributors: Saber (Muse) — contributor
